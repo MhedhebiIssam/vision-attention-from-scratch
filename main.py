@@ -4,6 +4,9 @@ from pathlib import Path
 
 
 HERE = Path(__file__).resolve().parent
-x = TinyImageNet(root = HERE / "data" / "tiny-imagenet-200" , split = "val") 
+train_dataset = TinyImageNet(root = HERE / "data" / "tiny-imagenet-200" , split = "train") 
         
-print(x[0])
+
+
+
+
