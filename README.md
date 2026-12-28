@@ -11,7 +11,7 @@ Vision attention mechanisms from scratch using Python and PyTorch.
 
 make download-data
 
-``
+```
 
 ### Loading TinyImageNet data : 
 ```python
@@ -21,4 +21,4 @@ train_dataset = tiny.TinyImageNet(root = "......../tiny-imagenet-200" , split = 
 val_dataset = tiny.TinyImageNet(root = "......../tiny-imagenet-200" , split = "val" , transform = None )
 print(val_dataset[0]) # (data , id_class_as_int)
 
-``
+```
