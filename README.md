@@ -17,8 +17,8 @@ make download-data
 ```python
 for vit.TinyImageNet import TinyImageNet 
 
-train_dataset = tiny.TinyImageNet(root = "......../tiny-imagenet-200" , split = "train" , transform = None ) # split = "train" default value 
-val_dataset = tiny.TinyImageNet(root = "......../tiny-imagenet-200" , split = "val" , transform = None )
+train_dataset = TinyImageNet(root = "......../tiny-imagenet-200" , split = "train" , transform = None ) # split = "train" default value 
+val_dataset = TinyImageNet(root = "......../tiny-imagenet-200" , split = "val" , transform = None )
 print(val_dataset[0]) # (data , id_class_as_int)
 
 ```
